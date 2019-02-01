@@ -7,3 +7,6 @@ There are:
  * Data Acquirers 
 
 Potentially each of these should inherit a class.
+
+## Test Harness
+Because everything is in python, we can use `unittest` to create tests for the devices. That way we can make changes to the code and test without being near the device itself.
